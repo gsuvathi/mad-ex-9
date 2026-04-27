@@ -1,0 +1,15 @@
+&lt;RelativeLayout xmlns:android=&quot;http://schemas.android.com/apk/res/android&quot;
+
+xmlns:tools=&quot;http://schemas.android.com/tools&quot;
+android:layout_width=&quot;match_parent&quot;
+android:layout_height=&quot;match_parent&quot;
+tools:context=&quot;.MainActivity&quot;&gt;
+
+&lt;TextView
+android:id=&quot;@+id/textView1&quot;
+android:layout_width=&quot;wrap_content&quot;
+android:layout_height=&quot;wrap_content&quot;
+android:layout_marginLeft=&quot;75dp&quot;
+android:layout_marginTop=&quot;46dp&quot;
+android:text=&quot;TextView&quot; /&gt;
+&lt;/RelativeLayout&gt;
